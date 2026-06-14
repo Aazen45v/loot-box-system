@@ -1,6 +1,7 @@
-build/*
-traces/*
-.trace
-.coverage*
+node_modules/
+dist/
+coverage/
+.env
+*.log
 
 .vscode
